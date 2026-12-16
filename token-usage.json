@@ -1,1 +1,18 @@
-{"chatgpt":{"label":"ChatGPT","remaining_pct":75,"reset":"12/21 11:11"},"claude":{"label":"Claude","remaining_pct":92,"reset":"12/17 18:00"},"muse":{"label":"Muse","remaining_pct":52,"reset":"12/18 01:22"},"updated_at":"2026-12-16 08:13"}
+{
+  "updated_at": "2026-12-17 08:01",
+  "muse": {
+    "label": "Muse",
+    "remaining_pct": 40,
+    "reset": "12/18 01:22"
+  },
+  "claude": {
+    "label": "Claude",
+    "remaining_pct": 88,
+    "reset": "12/17 17:59"
+  },
+  "chatgpt": {
+    "label": "ChatGPT",
+    "remaining_pct": 100,
+    "reset": "12/24 07:59"
+  }
+}
