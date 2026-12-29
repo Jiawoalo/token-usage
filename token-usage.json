@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-30 08:00",
+  "updated_at": "2026-12-30 08:12",
   "muse": {
     "label": "Muse",
-    "remaining_pct": 12,
+    "remaining_pct": 11,
     "reset": "1/1 04:08"
   },
   "claude": {
@@ -13,6 +13,6 @@
   "chatgpt": {
     "label": "ChatGPT",
     "remaining_pct": 96,
-    "reset": "1/5 18:59"
+    "reset": "1/5 19:11"
   }
 }
