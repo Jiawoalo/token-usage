@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02 08:00",
+  "updated_at": "2027-01-02 08:14",
   "muse": {
     "label": "Muse",
     "remaining_pct": 83,
@@ -13,6 +13,6 @@
   "chatgpt": {
     "label": "ChatGPT",
     "remaining_pct": 97,
-    "reset": "1/8 17:59"
+    "reset": "1/8 17:58"
   }
 }
